@@ -9,7 +9,7 @@
 - [⚙️・Setting up](#setup)
 - [💼・Term](#terms)
 - [🕵️‍♂️・Authors](#authors)
-- [🪄・Discord](https://discord.gg/uhq)
+- [🪄・Discord](https://discord.gg/Ns26dEmC2Y)
 
 ## <a id="deploys"></a>📩 〢 Deploys
 [![Deploy](https://raw.githubusercontent.com/Nekros-dsc/deploy-buttons/main/buttons/remade/replit.svg)](https://replit.com/github.com/Ruwin-dsc/Better-Protect-Remade)

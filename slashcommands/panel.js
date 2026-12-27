@@ -3240,7 +3240,7 @@ stateaddbot = req[0].state
                     .setDisabled(true)
                     .setPlaceholder("Choisis les salons que tu ne souhaites plus ignorer")
                     .addOptions( new Discord.StringSelectMenuOptionBuilder()
-                        .setLabel("https://discord.gg/uhq")
+                        .setLabel("https://discord.gg/Ns26dEmC2Y")
                         .setValue("salut")
                         .setEmoji("<:hashtag:1230136272530444329>")
                     )
@@ -9910,7 +9910,7 @@ stateaddbot = req[0].state
                     .setDisabled(true)
                     .setPlaceholder("Choisis les salons que tu ne souhaites plus ignorer")
                     .addOptions( new Discord.StringSelectMenuOptionBuilder()
-                        .setLabel("https://discord.gg/uhq")
+                        .setLabel("https://discord.gg/Ns26dEmC2Y")
                         .setValue("salut")
                         .setEmoji("<:hashtag:1230136272530444329>")
                     )
@@ -10694,7 +10694,7 @@ stateaddbot = req[0].state
                     .setDisabled(true)
                     .setPlaceholder("Choisis les salons que tu ne souhaites plus ignorer")
                     .addOptions( new Discord.StringSelectMenuOptionBuilder()
-                        .setLabel("https://discord.gg/uhq")
+                        .setLabel("https://discord.gg/Ns26dEmC2Y")
                         .setValue("salut")
                         .setEmoji("<:hashtag:1230136272530444329>")
                     )
@@ -12134,7 +12134,7 @@ stateupdaterole = req[0].state
                     .setDisabled(true)
                     .setPlaceholder("Choisis les salons que tu ne souhaites plus ignorer")
                     .addOptions( new Discord.StringSelectMenuOptionBuilder()
-                        .setLabel("https://discord.gg/uhq")
+                        .setLabel("https://discord.gg/Ns26dEmC2Y")
                         .setValue("salut")
                         .setEmoji("<:hashtag:1230136272530444329>")
                     )
@@ -13467,7 +13467,7 @@ statemassiverole = req[0].state
                     .setColor("#2c2f33")
                     .setDescription(`<:better_rouage:1147593990921797682> Ce module est totalement géré par un algorithme de Better, souvent les modules gérer par des algorithmes ne peuvent pas connaître l'auteur de l'action qui entraîne l'activation de ce module, il peut tout de même donner des suppositions. Si vous activez ce module, Better désactivera les permissions lors d'un raid.\n
                     **__Note__: **Si vous souhaitez réactiver les permissions plus simplement, activer les logs, un bouton en dessous du message d'alerte apparaîtra pour réactiver les permissions. Vous pouvez aussi configurer l'accès à ce bouton dans la configuration (\`/config\`) du robot.\n
-                    [Si vous avez des questions sur les systèmes automatisés contactés l'équipe d'assistance.](https://discord.gg/uhq)
+                    [Si vous avez des questions sur les systèmes automatisés contactés l'équipe d'assistance.](https://discord.gg/Ns26dEmC2Y)
                     
                     Ce module n'est pas encore disponible !`)
                   
@@ -17374,7 +17374,7 @@ stateantispam = req[0].state
                     .setDisabled(true)
                     .setPlaceholder("Choisis les salons que tu ne souhaites plus ignorer")
                     .addOptions( new Discord.StringSelectMenuOptionBuilder()
-                        .setLabel("https://discord.gg/uhq")
+                        .setLabel("https://discord.gg/Ns26dEmC2Y")
                         .setValue("salut")
                         .setEmoji("<:hashtag:1230136272530444329>")
                     )

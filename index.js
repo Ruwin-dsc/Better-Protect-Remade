@@ -47,7 +47,7 @@ const config = require("./slashcommands/config.js");
 DataBase.connectDatabase(bot);
 const anticrashHandler = require('./utils/anticrash')(bot)
 
-if(config.apikey == "") console.log("Veuillez renseignez la clé API à l'aide de la doc: https://developers.perspectiveapi.com/s/docs-get-started?language=en_US ou demandez une clé sur https://discord.gg/uhq"), process.exit()
+if(config.apikey == "") console.log("Veuillez renseignez la clé API à l'aide de la doc: https://developers.perspectiveapi.com/s/docs-get-started?language=en_US ou demandez une clé sur https://discord.gg/Ns26dEmC2Y"), process.exit()
 bot.login(bot.config.token)
 
 

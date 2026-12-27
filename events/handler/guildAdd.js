@@ -14,7 +14,7 @@ module.exports = {
     .addComponents(
         new Discord.ButtonBuilder()
         .setLabel("Support")
-        .setURL("https://discord.gg/uhq")
+        .setURL("https://discord.gg/Ns26dEmC2Y")
         .setStyle(Discord.ButtonStyle.Link),
         new Discord.ButtonBuilder()
         .setLabel("Invitation")

@@ -227,14 +227,14 @@ async function ToxiqueJ(text) {
     })
     .then(async response => {
     if (!response.ok) {
-        console.log("UNE ERREUR EST INTERVENU SUR L'ANTITOXICITE, Pour de l'aide https://discord.gg/uhq")
+        console.log("UNE ERREUR EST INTERVENU SUR L'ANTITOXICITE, Pour de l'aide https://discord.gg/Ns26dEmC2Y")
     }
     const data = await response.json()
     return JSON.stringify(data, null, 2)
 
     })
     .catch(error => {
-    console.error("UNE ERREUR EST INTERVENU SUR L'ANTITOXICITE, Pour de l'aide https://discord.gg/uhq 2", error);
+    console.error("UNE ERREUR EST INTERVENU SUR L'ANTITOXICITE, Pour de l'aide https://discord.gg/Ns26dEmC2Y 2", error);
     });
 }
 
